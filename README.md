@@ -50,12 +50,7 @@ O assistente segue um ciclo contínuo:
     ├── README.md
     │
     ├── prompts/
-    │   └── coach-corrida.md
-    │
-    └── examples/
-        ├── iniciante-sedentarismo.md
-        ├── plano-5km.md
-        └── feedback-pos-treino.md
+        └── coach-corrida.md
 
 ## 🚀 Como utilizar
 
@@ -136,12 +131,7 @@ The assistant follows a continuous cycle:
     ├── README.md
     │
     ├── prompts/
-    │   └── coach-corrida.md
-    │
-    └── examples/
-        ├── iniciante-sedentarismo.md
-        ├── plano-5km.md
-        └── feedback-pos-treino.md
+        └── coach-corrida.md
 
 ## 🚀 How to Use
 
@@ -222,12 +212,7 @@ El asistente sigue un ciclo continuo:
     ├── README.md
     │
     ├── prompts/
-    │   └── coach-corrida.md
-    │
-    └── examples/
-        ├── iniciante-sedentarismo.md
-        ├── plano-5km.md
-        └── feedback-pos-treino.md
+        └── coach-corrida.md
 
 ## 🚀 Cómo utilizarlo
 
