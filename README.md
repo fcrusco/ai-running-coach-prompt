@@ -57,7 +57,7 @@ AI-RUNNING-COACH-PROMPT/
     ├── iniciante-sedentarismo.md
     ├── plano-5km.md
     └── feedback-pos-treino.md
-
+```text
 
 🚀 Como utilizar
 Acesse o arquivo:
