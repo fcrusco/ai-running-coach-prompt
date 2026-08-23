@@ -168,3 +168,86 @@ Users should seek professional medical evaluation in case of persistent pain, re
 
 
 ----------------------------------------------
+
+
+# AI Running Coach Prompt 🏃‍♂️🤖
+
+Un prompt diseñado para su uso con herramientas de Inteligencia Artificial basadas en LLM, creado para generar y acompañar planes personalizados de entrenamiento para carreras en ruta.
+
+## 🎯 Objetivo
+
+Este proyecto proporciona un prompt que transforma un LLM en un asistente virtual de running capaz de:
+
+- Recopilar información sobre el corredor
+- Identificar objetivos y distancias objetivo
+- Evaluar el historial de entrenamiento
+- Tener en cuenta el peso y la altura
+- Considerar limitaciones ortopédicas e información relevante sobre la salud
+- Considerar entrenamientos de fuerza y musculación
+- Considerar carreras en calle, cinta de correr, subidas y bajadas
+- Ofrecer orientación sobre zapatillas de running y tipo de pisada
+- Ofrecer orientación sobre ropa, calcetines y equipamiento
+- Sugerir una evaluación médica o un chequeo cuando sea apropiado
+- Crear un plan de entrenamiento personalizado
+- Acompañar los comentarios después de cada entrenamiento
+- Adaptar continuamente el plan de entrenamiento
+- Utilizar, siempre que sea posible, evidencia científica relacionada con la ciencia del deporte y el entrenamiento
+
+## 🔄 Cómo funciona
+
+El asistente sigue un ciclo continuo:
+
+    Evaluación inicial
+            ↓
+    Recopilación del historial de entrenamiento
+            ↓
+    Definición del objetivo
+            ↓
+    Generación del plan de entrenamiento
+            ↓
+    Realización del entrenamiento
+            ↓
+    Feedback del corredor
+            ↓
+    Análisis del entrenamiento
+            ↓
+    Ajuste del plan
+            ↓
+    Siguiente entrenamiento
+
+## 📁 Estructura del proyecto
+
+    AI-RUNNING-COACH-PROMPT/
+    │
+    ├── README.md
+    │
+    ├── prompts/
+    │   └── coach-corrida.md
+    │
+    └── examples/
+        ├── iniciante-sedentarismo.md
+        ├── plano-5km.md
+        └── feedback-pos-treino.md
+
+## 🚀 Cómo utilizarlo
+
+Accede al archivo: [prompts/coach-corrida.md](https://github.com/fcrusco/ai-running-coach-prompt/blob/main/prompts/coach-corrida.md)
+
+1. Copia el contenido completo del prompt.
+2. Pega el prompt en la herramienta de IA o LLM de tu preferencia.
+3. Inicia la conversación con el asistente.
+4. Responde a las preguntas sobre tus objetivos, historial y rutina.
+5. Después de recibir tu plan, vuelve después de cada entrenamiento para informar cómo fue la sesión.
+
+## 🧠 Enfoque
+
+La planificación busca combinar:
+**Evidencia científica + Individualización + Historial de entrenamiento + Objetivo + Feedback continuo**
+
+El objetivo no es crear un plan fijo, sino un proceso adaptativo para acompañar y guiar al corredor.
+
+## ⚠️ Aviso
+
+Este proyecto tiene una finalidad educativa e informativa.
+Las orientaciones generadas por una IA no sustituyen la evaluación médica, fisioterapéutica, nutricional ni el acompañamiento de profesionales de educación física cuando sea necesario.
+El usuario debe buscar una evaluación profesional en caso de dolor persistente, síntomas relevantes o cualquier otra situación que pueda requerir atención especializada.
