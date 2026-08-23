@@ -56,11 +56,11 @@ AI-RUNNING-COACH-PROMPT/
     ├── iniciante-sedentarismo.md
     ├── plano-5km.md
     └── feedback-pos-treino.md
-´´´
+
 🚀 Como utilizar
-Acesse o arquivo:
+Acesse o arquivo:´´´
 [prompts/coach-corrida.md](https://github.com/fcrusco/ai-running-coach-prompt/blob/main/prompts/coach-corrida.md)
-Copie o conteúdo completo do prompt.
+´´´textCopie o conteúdo completo do prompt.
 Cole o prompt na ferramenta de IA ou LLM de sua preferência.
 Inicie a conversa com o assistente.
 Responda às perguntas sobre seu objetivo, histórico e rotina.
