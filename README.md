@@ -60,11 +60,8 @@ AI-RUNNING-COACH-PROMPT/
 
 
 🚀 Como utilizar
-
 Acesse o arquivo:
-
-prompts/coach-corrida.md
-
+[prompts/coach-corrida.md](https://github.com/fcrusco/ai-running-coach-prompt/blob/main/prompts/coach-corrida.md)
 Copie o conteúdo completo do prompt.
 Cole o prompt na ferramenta de IA ou LLM de sua preferência.
 Inicie a conversa com o assistente.
@@ -73,32 +70,23 @@ Após receber a planilha, retorne após cada treino para informar como foi a ses
 
 
 🧠 Abordagem
-
 O planejamento busca combinar:
-
 Evidência científica + Individualização + Histórico de treinamento + Objetivo + Feedback contínuo
-
 O objetivo não é criar uma planilha fixa, mas um processo adaptativo de acompanhamento do corredor.
 
 
 ⚠️ Aviso
-
 Este projeto possui finalidade educacional e informativa.
-
 As orientações geradas por uma IA não substituem avaliação médica, fisioterapêutica, nutricional ou acompanhamento de profissionais de educação física quando necessário.
-
 O usuário deve procurar avaliação profissional em caso de dores persistentes, sintomas relevantes ou outras situações que possam exigir acompanhamento especializado.
 
 ------------------------------
 
 # AI Running Coach Prompt 🏃‍♂️🤖
-
 A prompt designed for use with LLM-based Artificial Intelligence tools, created to generate and monitor personalized road running training plans.
 
 ## 🎯 Objective
-
 This project provides a prompt that transforms an LLM into a virtual running assistant capable of:
-
 * Collecting information about the runner
 * Identifying the runner's goal and target distance
 * Evaluating training history
@@ -115,7 +103,6 @@ This project provides a prompt that transforms an LLM into a virtual running ass
 * Using, whenever possible, scientific evidence related to sports science and training
 
 ## 🔄 How It Works
-
 The assistant follows a continuous cycle:
 
 ```text
@@ -158,7 +145,7 @@ AI-RUNNING-COACH-PROMPT/
 
 1. Access the following file:
 
-   `prompts/coach-corrida.md`
+   [`prompts/coach-corrida.md`](https://github.com/fcrusco/ai-running-coach-prompt/blob/main/prompts/coach-corrida.md)
 
 2. Copy the complete prompt content.
 
@@ -258,7 +245,7 @@ AI-RUNNING-COACH-PROMPT/
 
 1. Accede al archivo:
 
-   `prompts/coach-corrida.md`
+  [`prompts/coach-corrida.md`](https://github.com/fcrusco/ai-running-coach-prompt/blob/main/prompts/coach-corrida.md)
 
 2. Copia todo el contenido del prompt.
 
