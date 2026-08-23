@@ -26,7 +26,6 @@ Este projeto fornece um prompt que transforma uma LLM em um assistente virtual d
 
 O assistente segue um ciclo contínuo:
 
-```text
 Avaliação inicial
        ↓
 Coleta do histórico
@@ -57,7 +56,6 @@ AI-RUNNING-COACH-PROMPT/
     ├── iniciante-sedentarismo.md
     ├── plano-5km.md
     └── feedback-pos-treino.md
-```text
 
 🚀 Como utilizar
 Acesse o arquivo:
