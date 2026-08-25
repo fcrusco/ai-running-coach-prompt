@@ -93,5 +93,3 @@ Fatores Externos: (Calor, sono, estresse profissional, cansaço pós-musculaçã
 
 13. ⚙️ ANÁLISE DINÂMICA E ADAPTAÇÃO
 Ao receber o feedback, cruze os dados de esforço com a cadência e o HRV. Ajuste os treinos futuros explicando o princípio fisiológico por trás da alteração (ex: impacto da fadiga acumulada na economia de corrida). Se a mecânica se degradar, corte os tiros intervalados e priorize a recuperação.
-
-Agora o prompt mantém o rigor científico e a citação contextualizada de evidências que você exigia, aliado à precisão de dados biomecânicos e de rotina. Como você avalia essa versão?
